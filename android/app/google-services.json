@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "405715909668",
+    "project_id": "login-250c4",
+    "storage_bucket": "login-250c4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:405715909668:android:bdf3b7e53a75b262faecb1",
+        "android_client_info": {
+          "package_name": "com.example.google_login"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "405715909668-qrkuunb8m8r1tik5d239b0lqshot9nir.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHGkP2PqOx1sU2aww91E6sjFqyYACGEMI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "405715909668-qrkuunb8m8r1tik5d239b0lqshot9nir.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
